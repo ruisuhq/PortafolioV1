@@ -1,4 +1,5 @@
 import { Github, Linkedin, Mail, MessageCircle } from 'lucide-react'
+import { publicUrl } from '../lib/publicUrl'
 
 export default function Contact() {
     return (
@@ -16,7 +17,7 @@ export default function Contact() {
                 <a className="focus-ring inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/5 px-5 py-3 text-sm font-semibold text-white" href="https://www.linkedin.com/in/ruisuhq/" target="_blank" rel="noreferrer">
                     <Linkedin size={16} /> LinkedIn
                 </a>
-                <a className="focus-ring inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/5 px-5 py-3 text-sm font-semibold text-white" href="/cv.pdf" download>
+                <a className="focus-ring inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/5 px-5 py-3 text-sm font-semibold text-white" href={publicUrl('cv.pdf')} download>
                     <MessageCircle size={16} /> CV / Conversar
                 </a>
             </div>

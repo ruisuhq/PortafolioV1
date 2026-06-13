@@ -1,4 +1,5 @@
 import { useEffect } from 'react'
+import { publicUrl } from '../lib/publicUrl'
 
 type Props = {
     title: string
@@ -12,8 +13,8 @@ export default function SEOHead({ title, description, image, url, type = 'websit
     useEffect(() => {
         document.title = title
 
-        const canonicalUrl = new URL(url, window.location.origin).toString()
-        const imageUrl = new URL(image, window.location.origin).toString()
+        const canonicalUrl = publicUrl(url)
+        const imageUrl = publicUrl(image)
 
         document.documentElement.lang = 'es'
 

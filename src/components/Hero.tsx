@@ -1,6 +1,7 @@
 import { ArrowUpRight, FileDown, Github, Linkedin } from 'lucide-react'
 import { motion, useReducedMotion } from 'framer-motion'
 import { fadeUp, stagger } from '../lib/motion'
+import { publicUrl } from '../lib/publicUrl'
 
 export default function Hero() {
     const reduce = useReducedMotion()
@@ -42,7 +43,7 @@ export default function Hero() {
                         <a className="focus-ring inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/5 px-5 py-3 text-sm font-semibold text-white transition hover:bg-white/10" href="https://www.linkedin.com/in/ruisuhq/" target="_blank" rel="noopener noreferrer">
                             <Linkedin size={16} /> LinkedIn
                         </a>
-                        <a className="focus-ring inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/5 px-5 py-3 text-sm font-semibold text-white transition hover:bg-white/10" href="/cv.pdf" download>
+                        <a className="focus-ring inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/5 px-5 py-3 text-sm font-semibold text-white transition hover:bg-white/10" href={publicUrl('cv.pdf')} download>
                             <FileDown size={16} /> CV
                         </a>
                     </motion.div>
@@ -50,7 +51,7 @@ export default function Hero() {
 
                 <motion.aside variants={fadeUp} className="glass relative overflow-hidden rounded-[1.75rem] p-5">
                     <div className="flex items-start gap-4">
-                        <img src="/avatar-icon.png" alt="Foto de perfil de ruisuhq" width="96" height="96" decoding="async" className="h-24 w-24 rounded-3xl border border-white/10 bg-slate-900 object-cover" />
+                        <img src={publicUrl('avatar-icon.png')} alt="Foto de perfil de ruisuhq" width="96" height="96" decoding="async" className="h-24 w-24 rounded-3xl border border-white/10 bg-slate-900 object-cover" />
                         <div>
                             <p className="text-sm uppercase tracking-[0.25em] text-slate-400">Current focus</p>
                             <p className="mt-2 text-lg font-semibold text-white">Backend, arquitectura y productos web estáticos con buen rendimiento.</p>

@@ -11,6 +11,7 @@ import Footer from './components/Footer'
 import SEOHead from './components/SEOHead'
 import ProjectModal from './components/ProjectModal'
 import { projects } from './data/projects'
+import { publicUrl } from './lib/publicUrl'
 import type { Project } from './types'
 
 export default function App() {
@@ -52,8 +53,8 @@ export default function App() {
             <SEOHead
                 title="Luis Gerardo Briceño Caguado — ruisuhq"
                 description={siteDescription}
-                image="/avatar-icon.png"
-                url="/"
+                image={publicUrl('avatar-icon.png')}
+                url={publicUrl('')}
             />
             <Header activeSection={activeSection} />
             <main id="content" className="mx-auto max-w-6xl px-4 pb-20 pt-6 sm:px-6 lg:px-8">
